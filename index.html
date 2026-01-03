@@ -3,9 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <title>Document</title>
 </head>
 <body>
+
+
+     <div id="box"></div>
+     <div id="box2">I am learning jQuery !</div>
     
+        
+
+    <script>
+
+       (function($){
+         //alert("Page Loaded Success 1")
+         $('#box').html("Hello Good Morning !")
+            let x= $('#box2').html();
+            alert(x);
+      
+
+       })(jQuery);
+
+        // jQuery(function($){
+        //     alert('Page Loaded Successfully !')
+        // })
+
+        // $(document).ready(function($){
+        //     alert("Page Loaded Successfully 3");
+        // });
+
+    </script>
+
 </body>
 </html>
