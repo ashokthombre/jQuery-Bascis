@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        div {
+            border: 5px solid black;
+            padding: 10px;
+        }
+
+        ul {
+            border: 5px solid red;
+            padding: 10px;
+        }
+
+        li {
+            border: 5px solid blue;
+            padding: 10px;
+        }
+
+        a {
+            display: block;
+            border: 5px solid green;
+            padding: 10px;
+
+        }
+
+        span {
+            display: block;
+            border: 1px solid yellow;
+            padding: 10px;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div>
+        div
+        <ul>
+            ul
+            <li>
+                li
+                <a href="">
+                    a
+                    <span>
+                           span
+                    </span>
+                </a>
+            </li>
+            <li>
+                li2
+                <a href="">
+                    a2
+                    <span>
+                           span2
+                    </span>
+                </a>
+            </li>
+            <li>
+                li3
+                <a href="">
+                    a3
+                    <span>span3</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+
+    <script>
+
+        (function ($) {
+            //      alert('ok')
+
+     $('ul').children().css({'border':'10px solid purple'})
+
+      $('ul').find('span').css({'border':'10px solid yellow'})
+    
+
+        })(jQuery);
+    </script>
+</body>
+
+</html>
