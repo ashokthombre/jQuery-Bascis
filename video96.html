@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        div {
+            border: 1px solid red;
+            padding: 10px;
+        }
+
+        ul {
+            border: 1px solid green;
+            padding: 10px;
+        }
+
+        li {
+            border: 1px solid blue;
+            padding: 10px;
+        }
+
+        span {
+            display: block;
+            border: 1px solid yellow;
+            padding: 10px;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        div
+        <ul>
+            ul
+            <li>li
+                <span>
+                    span
+                </span>
+            </li>
+        </ul>
+    </div>
+    <script>
+
+        //  $('span').parentsUntil('div').css({ 'border': '10px solid red' });
+        //   $('span').parentsUntil('div').css({ 'color': 'red' });
+
+       $('span').closest('div').css({'border':'10px solid black'});
+
+        // (function ($) {
+        //     $('span').parentsUntil('ul').css({ 'border': '10px solid red' });
+        // })(jQuery);
+    </script>
+</body>
+
+</html>
